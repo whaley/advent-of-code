@@ -5,5 +5,5 @@ mypy-extensions==0.4.3
 packaging==21.3
 pluggy==1.0.0
 pyparsing==3.0.9
-pytest==7.2.0
+pytest==9.0.3
 typing_extensions==4.4.0
